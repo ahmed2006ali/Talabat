@@ -1,3 +1,9 @@
 <Solution>
-  <Project Path="Talabat/Talabat.csproj" />
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Talabat/Talabat.csproj">
+    <Platform Solution="*|x86" Project="x86" />
+  </Project>
 </Solution>
