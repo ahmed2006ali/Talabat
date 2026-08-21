@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet1" targetNamespace="http://tempuri.org/DataSet1.xsd" xmlns:mstns="http://tempuri.org/DataSet1.xsd" xmlns="http://tempuri.org/DataSet1.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet1" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_UserDSName="DataSet1" msprop:Generator_DataSetName="DataSet1">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Oracle" msprop:Generator_RowEvHandlerName="OracleRowChangeEventHandler" msprop:Generator_RowDeletedName="OracleRowDeleted" msprop:Generator_RowDeletingName="OracleRowDeleting" msprop:Generator_RowEvArgName="OracleRowChangeEvent" msprop:Generator_TablePropName="Oracle" msprop:Generator_RowChangedName="OracleRowChanged" msprop:Generator_RowChangingName="OracleRowChanging" msprop:Generator_TableClassName="OracleDataTable" msprop:Generator_RowClassName="OracleRow" msprop:Generator_TableVarName="tableOracle" msprop:Generator_UserTableName="Oracle">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ORDER_ID" msprop:Generator_ColumnPropNameInRow="ORDER_ID" msprop:Generator_ColumnPropNameInTable="ORDER_IDColumn" msprop:Generator_ColumnVarNameInTable="columnORDER_ID" msprop:Generator_UserColumnName="ORDER_ID" type="xs:int" minOccurs="0" />
+              <xs:element name="CUSTOMER_ID" msprop:Generator_ColumnPropNameInRow="CUSTOMER_ID" msprop:Generator_ColumnPropNameInTable="CUSTOMER_IDColumn" msprop:Generator_ColumnVarNameInTable="columnCUSTOMER_ID" msprop:Generator_UserColumnName="CUSTOMER_ID" type="xs:int" minOccurs="0" />
+              <xs:element name="RESTAURANT_ID" msprop:Generator_ColumnPropNameInRow="RESTAURANT_ID" msprop:Generator_ColumnPropNameInTable="RESTAURANT_IDColumn" msprop:Generator_ColumnVarNameInTable="columnRESTAURANT_ID" msprop:Generator_UserColumnName="RESTAURANT_ID" type="xs:int" minOccurs="0" />
+              <xs:element name="ORDER_DATE" msprop:Generator_ColumnPropNameInRow="ORDER_DATE" msprop:Generator_ColumnPropNameInTable="ORDER_DATEColumn" msprop:Generator_ColumnVarNameInTable="columnORDER_DATE" msprop:Generator_UserColumnName="ORDER_DATE" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="TOTAL_AMOUNT" msprop:Generator_ColumnPropNameInRow="TOTAL_AMOUNT" msprop:Generator_ColumnPropNameInTable="TOTAL_AMOUNTColumn" msprop:Generator_ColumnVarNameInTable="columnTOTAL_AMOUNT" msprop:Generator_UserColumnName="TOTAL_AMOUNT" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ORDER_STATUS" msprop:Generator_ColumnPropNameInRow="ORDER_STATUS" msprop:Generator_ColumnPropNameInTable="ORDER_STATUSColumn" msprop:Generator_ColumnVarNameInTable="columnORDER_STATUS" msprop:Generator_UserColumnName="ORDER_STATUS" type="xs:string" minOccurs="0" />
+              <xs:element name="DELIVERY_ADDRESS" msprop:Generator_ColumnPropNameInRow="DELIVERY_ADDRESS" msprop:Generator_ColumnPropNameInTable="DELIVERY_ADDRESSColumn" msprop:Generator_ColumnVarNameInTable="columnDELIVERY_ADDRESS" msprop:Generator_UserColumnName="DELIVERY_ADDRESS" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

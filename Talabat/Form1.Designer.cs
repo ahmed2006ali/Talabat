@@ -57,6 +57,8 @@
             this.label13 = new System.Windows.Forms.Label();
             this.contextMenuStrip1 = new System.Windows.Forms.ContextMenuStrip(this.components);
             this.btnViewOrders = new System.Windows.Forms.Button();
+            this.btnCustomerOrdersReport = new System.Windows.Forms.Button();
+            this.btnRestaurantSalesReport = new System.Windows.Forms.Button();
             this.dgvOrders = new System.Windows.Forms.DataGridView();
             this.btnOpenOrders = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dgvOrders)).BeginInit();
@@ -307,6 +309,26 @@
             this.btnViewOrders.UseVisualStyleBackColor = true;
             this.btnViewOrders.Click += new System.EventHandler(this.btnViewOrders_Click);
             // 
+            // btnCustomerOrdersReport
+            // 
+            this.btnCustomerOrdersReport.Location = new System.Drawing.Point(746, 270);
+            this.btnCustomerOrdersReport.Name = "btnCustomerOrdersReport";
+            this.btnCustomerOrdersReport.Size = new System.Drawing.Size(152, 35);
+            this.btnCustomerOrdersReport.TabIndex = 26;
+            this.btnCustomerOrdersReport.Text = "Customer Orders Report";
+            this.btnCustomerOrdersReport.UseVisualStyleBackColor = true;
+            this.btnCustomerOrdersReport.Click += new System.EventHandler(this.btnCustomerOrdersReport_Click);
+            // 
+            // btnRestaurantSalesReport
+            // 
+            this.btnRestaurantSalesReport.Location = new System.Drawing.Point(746, 320);
+            this.btnRestaurantSalesReport.Name = "btnRestaurantSalesReport";
+            this.btnRestaurantSalesReport.Size = new System.Drawing.Size(152, 35);
+            this.btnRestaurantSalesReport.TabIndex = 27;
+            this.btnRestaurantSalesReport.Text = "Restaurant Sales Report";
+            this.btnRestaurantSalesReport.UseVisualStyleBackColor = true;
+            this.btnRestaurantSalesReport.Click += new System.EventHandler(this.btnRestaurantSalesReport_Click);
+            // 
             // dgvOrders
             // 
             this.dgvOrders.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
@@ -334,6 +356,8 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1183, 1174);
             this.Controls.Add(this.btnOpenOrders);
+            this.Controls.Add(this.btnCustomerOrdersReport);
+            this.Controls.Add(this.btnRestaurantSalesReport);
             this.Controls.Add(this.dgvOrders);
             this.Controls.Add(this.btnViewOrders);
             this.Controls.Add(this.label13);
@@ -403,6 +427,8 @@
         private System.Windows.Forms.Button btnViewOrders;
         private System.Windows.Forms.DataGridView dgvOrders;
         private System.Windows.Forms.Button btnOpenOrders;
+        private System.Windows.Forms.Button btnCustomerOrdersReport;
+        private System.Windows.Forms.Button btnRestaurantSalesReport;
     }
 }
 

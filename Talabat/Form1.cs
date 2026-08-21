@@ -172,5 +172,88 @@ namespace Talabat
             OrderManagement form2 = new OrderManagement();
             form2.Show();
         }
+
+        private void btnCustomerOrdersReport_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                OracleCommand cmd = new OracleCommand();
+
+                cmd.Connection = conn;
+
+                cmd.CommandText = "GET_ORDERS_BY_CUSTOMER";
+
+                cmd.CommandType = CommandType.StoredProcedure;
+
+                cmd.Parameters.Add("P_CUSTOMER_ID", OracleDbType.Decimal).Value =
+                    Convert.ToDecimal(txtCustomerID.Text);
+
+                cmd.Parameters.Add("P_RESULT", OracleDbType.RefCursor).Direction =
+                    ParameterDirection.Output;
+
+                OracleDataAdapter da = new OracleDataAdapter(cmd);
+
+                DataSet ds = new DataSet();
+
+                da.Fill(ds);
+                if (ds.Tables.Count > 0)
+                {
+                    ds.Tables[0].TableName = "Oracle";
+                    ds.DataSetName = "DataSet1";
+                }
+
+                CustomerOrdersReportForm rptForm = new CustomerOrdersReportForm(ds, txtCustomerID.Text);
+                rptForm.Show();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error loading report data: " + ex.Message);
+            }
+        }
+
+        private void btnRestaurantSalesReport_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                RestaurantIdInputForm inputForm = new RestaurantIdInputForm();
+                string input = null;
+                if (inputForm.ShowDialog(this) == System.Windows.Forms.DialogResult.OK)
+                {
+                    input = inputForm.RestaurantId;
+                }
+
+                OracleCommand cmd = new OracleCommand();
+                cmd.Connection = conn;
+
+                if (string.IsNullOrWhiteSpace(input))
+                {
+                    cmd.CommandText = "SELECT ORDER_ID, CUSTOMER_ID, RESTAURANT_ID, ORDER_DATE, TOTAL_AMOUNT, ORDER_STATUS, DELIVERY_ADDRESS FROM ORDERS";
+                    cmd.CommandType = CommandType.Text;
+                }
+                else
+                {
+                    cmd.CommandText = "SELECT ORDER_ID, CUSTOMER_ID, RESTAURANT_ID, ORDER_DATE, TOTAL_AMOUNT, ORDER_STATUS, DELIVERY_ADDRESS FROM ORDERS WHERE RESTAURANT_ID = :rid";
+                    cmd.CommandType = CommandType.Text;
+                    cmd.Parameters.Add("rid", OracleDbType.Decimal).Value = Convert.ToDecimal(input);
+                }
+
+                OracleDataAdapter da = new OracleDataAdapter(cmd);
+                DataSet ds = new DataSet();
+                da.Fill(ds);
+
+                int restaurantId = 0;
+                if (!string.IsNullOrWhiteSpace(input))
+                {
+                    int.TryParse(input, out restaurantId);
+                }
+
+                RestaurantSalesReportForm rptForm = new RestaurantSalesReportForm(ds, restaurantId);
+                rptForm.Show();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error loading restaurant report data: " + ex.Message);
+            }
+        }
     }
 }

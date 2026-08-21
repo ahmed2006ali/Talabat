@@ -3,7 +3,7 @@
     <Platform Name="Any CPU" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Talabat/Talabat.csproj">
+  <Project Path="Talabat/Talabat.csproj" Id="6c8b5ef0-df0c-4695-b7de-a1907d9467b0">
     <Platform Solution="*|x86" Project="x86" />
   </Project>
 </Solution>
